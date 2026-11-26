@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170">
+  <rect width="1280" height="170" rx="18" fill="#0b1222"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g fill="#22c55e" font-size="54" font-weight="900">
+      <text x="160" y="90">14</text>
+      <text x="480" y="90">24/7</text>
+      <text x="800" y="90">5000</text>
+      <text x="1120" y="90">0</text>
+    </g>
+    <g fill="#94a3b8" font-size="20">
+      <text x="160" y="128">бирж в реальном времени</text>
+      <text x="480" y="128">слушает рынок за тебя</text>
+      <text x="800" y="128">свечей на графике</text>
+      <text x="1120" y="128">торговых ключей нужно</text>
+    </g>
+  </g>
+  <g stroke="#1e293b" stroke-width="2"><path d="M320 40V130M640 40V130M960 40V130"/></g>
+</svg>
