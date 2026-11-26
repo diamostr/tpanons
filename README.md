@@ -101,7 +101,7 @@
 
 Все знают, что вести дневник сделок нужно. Почти никто не ведёт, потому что это скучно. **Панда убирает скучную часть: ты торгуешь, она записывает.**
 
-- **Сделки подтягиваются сами** с Binance, Bybit, OKX, Bitget и Gate каждые 15 минут. Ключ только на чтение.
+- **Сделки подтягиваются сами** с Binance, Bybit, OKX, Bitget и Gate и сразу появляются в дневнике. Ключ только на чтение.
 - **График у каждой сделки:** свечи вокруг входа и выхода, видно, где зашёл и где стоило.
 - **Год, месяц, неделя, день.** Заметки и оценка от 1 до 5 звёзд к каждому дню.
 - **Недельный отчёт картинкой** — показать в чате или оставить себе.
@@ -179,7 +179,7 @@
 
 **Work**, a tab inside Trainer, is a trader's workstation: a cross-exchange volume search with four timeframes per click, an inflow detector, a screener, a colour-coded watchlist, alerts, and fast charts with USD volume, open interest and CVD from every exchange, up to 5,000 candles, and one-click screenshots.
 
-**Panda** is a trading journal that fills itself: read-only sync from Binance, Bybit, OKX, Bitget and Gate every 15 minutes, a candle chart for every trade, notes and ratings by day, week, month and year, and a weekly report image.
+**Panda** is a trading journal that fills itself: read-only sync from Binance, Bybit, OKX, Bitget and Gate, with trades showing up in the journal right away, a candle chart for every trade, notes and ratings by day, week, month and year, and a weekly report image.
 
 Analysis only. No trading, no trading keys. Source code is private; this repository is the showcase. Star and watch releases to follow along, or open an issue to request early access.
 
